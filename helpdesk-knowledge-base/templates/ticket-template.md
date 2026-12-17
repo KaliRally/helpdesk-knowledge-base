@@ -1,0 +1,12 @@
+# Ticket Documentation Template
+- **Ticket #:**
+- **Priority:** P1 (business down) / P2 (many users or VIP) / P3 (single user blocked) / P4 (minor / request)
+- **User & contact:**
+- **Device / asset tag:**
+- **Issue (in user's words):**
+- **When did it start? Any recent changes?**
+- **Troubleshooting steps taken (and results):**
+- **Resolution / workaround:**
+- **Escalated to (if any) + reason:**
+- **User confirmed resolved? (Y/N)**
+- **KB article linked:**
